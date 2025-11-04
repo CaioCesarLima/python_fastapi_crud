@@ -10,6 +10,11 @@ class ProdutoUpdate(BaseModel):
     cliente: str | None = None
     descricao: str | None = None
     valor: float | None = None
+    status: str | None = None
+
+class StatusUpdate(BaseModel):
+     status: str | None = None
+
 
 class ProdutoResponse(BaseModel):
     id: int 
